@@ -1,8 +1,8 @@
 cask "appswitcher" do
-  version "0.2.27"
-  sha256 "2a1d201c663c7c5bf2d9d49a9877143790684da49eca1617b5709c71eca4d4cc"
+  version "0.2.28"
+  sha256 "7209320fa2ccfc861648ee0942935075772bcab185b69169dd522e30815ca8cb"
 
-  url "https://dynacom.studio/download/appswitcher/releases/857346343/AppSwitcher-#{version}.dmg",
+  url "https://dynacom.studio/download/appswitcher/releases/951255531/AppSwitcher-#{version}.dmg",
       verified: "dynacom.studio/download/appswitcher/"
   name "AppSwitcher"
   desc "Multi-level, customisable Alt+Tab switcher for macOS"
