@@ -1,14 +1,12 @@
 class Inix < Formula
   desc "Build, sign, notarise, and deploy Apple apps from Linux and macOS"
   homepage "https://inix.run"
-  version "0.6.0"
+  url "https://github.com/DynacomSolutions/iNIX/releases/download/v0.6.0/inix-darwin-arm64.tar.gz"
+  sha256 "99b258491982420b1604cb4e6a0d1220b6c97e44831cc25ae2ac4ee0e01f41f8"
   license "MIT"
 
   on_macos do
-    on_arm do
-      url "https://github.com/DynacomSolutions/iNIX/releases/download/v0.6.0/inix-darwin-arm64.tar.gz"
-      sha256 "99b258491982420b1604cb4e6a0d1220b6c97e44831cc25ae2ac4ee0e01f41f8"
-    end
+    depends_on arch: :arm64
   end
 
   on_linux do
