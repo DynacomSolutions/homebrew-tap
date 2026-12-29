@@ -1,5 +1,17 @@
 # Dynacom Homebrew Tap
 
+## iNix CLI
+
+```sh
+brew install dynacomsolutions/tap/inix
+```
+
+Installs the pre-built standalone `inix` binary (including `inix device`) on
+macOS (Apple Silicon) and Linux (`arm64` and `amd64`). See
+[inix.run](https://inix.run) for documentation.
+
+## AppSwitcher
+
 ```sh
 brew install --cask dynacomsolutions/tap/appswitcher
 ```
